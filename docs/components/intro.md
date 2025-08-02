@@ -35,10 +35,6 @@ uView遵循[MIT](https://baike.baidu.com/item/MIT/10772952)开源协议，意味
 注意：这并不意味着您可以将uView应用到非法的领域，比如涉及赌博，暴力等方面。如因此产生纠纷或法律问题，uView相关方及言信科技不承担任何责任。
 
 
-### 捐赠uView的研发
-		
-<donation></donation>
-
 
 <style>
 .intro-logo {

@@ -68,9 +68,6 @@ uView 拥有众多用户，且文档详尽，经得起推敲，受得住考验�
 
 <br>
 
-### 捐赠 uView 的研发
-
-<donation></donation>
 
 <style scoped>
 .page {

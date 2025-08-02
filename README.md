@@ -6,7 +6,11 @@
 
 ## 说明
 
-uView UI，是[uni-app](https://uniapp.dcloud.io/)生态优秀的UI框架，全面的组件和便捷的工具会让您信手拈来，如鱼得水
+YiLian-uView UI，是基于uView UI[uni-app](https://uniapp.dcloud.io/)的生态优秀的UI框架
+
+资源有限, 暂时优先 weChart 支持
+
+
 
 ## 文档环境
 node 14.x
@@ -31,10 +35,6 @@ npm run build
 - [更新日志](https://uviewui.com/components/changelog.html)
 - [升级指南](https://uviewui.com/components/changelog.html)
 - [关于我们](https://uviewui.com/cooperation/about.html)
-
-## 交流反馈
-
-欢迎加入我们的QQ群交流反馈：[点此跳转](https://www.uviewui.com/components/addQQGroup.html)
 
 ## 关于PR
 

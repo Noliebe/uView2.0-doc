@@ -122,6 +122,9 @@
 | fontSize		| 文字大小							| String &#124; Number	| 19		| -						|
 | iconSize	<badge text="2.0.32" />	| 图标大小							| String &#124; Number	| 28		| -						|
 | loadingColor	| 加载中图标的颜色					| String				| #C8C8C8	| -						|
+| customStyle	| 自定义样式					| String				| {}	| -						|
+
+
 
 
 

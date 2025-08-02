@@ -6,7 +6,7 @@
                 marginTop: showV2Tips ? '2.3rem' : 0,
             }"
         >
-            <a
+            <!-- <a
                 v-for="item in adList"
                 :key="item._id"
                 class="jump-linker"
@@ -14,7 +14,7 @@
                 :href="item.link ? item.link : 'javascript:;'"
             >
               <img :alt="item.title" :src="`https://api.uviewui.com${item.imageUrl}`" />
-            </a>
+            </a> -->
             <NavLinks />
             <slot name="top" />
             <SidebarLinks
@@ -29,7 +29,7 @@
 <script>
 import SidebarLinks from "@theme/components/SidebarLinks.vue";
 import NavLinks from "@theme/components/NavLinks.vue";
-import axios from 'axios'
+// import axios from 'axios'
 
 export default {
     name: "Sidebar",
@@ -46,12 +46,6 @@ export default {
     },
     props: ["items"],
     created() {
-        axios.get(`https://api.uviewui.com/client/ad?code=left-top`).then(({ data }) => {
-            const { data: { list }, code } = data
-            if (code === 0) {
-                this.adList = list
-            }
-        })
     },
     methods: {},
 };

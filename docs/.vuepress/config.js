@@ -85,14 +85,6 @@ module.exports = {
       link: '/components/resource'
     },
     {
-      text: '关于我们',
-      link: '/cooperation/about'
-    },
-    {
-      text: '捐赠名单',
-      link: '/cooperation/donation'
-    },
-    {
       text: '2.X',
       items: [{
         text: '1.X',
@@ -115,7 +107,6 @@ module.exports = {
         collapsable: false,
         sidebarDepth: 0,
         children: [
-          ['/components/addQQGroup', '加 QQ 群交流反馈'],
           ['/components/intro', '介绍'],
           ['/components/install', '安装'],
           ['/components/setting', '配置'],
@@ -226,6 +217,7 @@ module.exports = {
           sidebarDepth: 0,
           children: [
             // '/components/dropdown',
+            '/components/filterDropdown',
             '/components/tabbar',
             '/components/backTop',
             '/components/navbar',
@@ -263,7 +255,6 @@ module.exports = {
         sidebarDepth: 0,
         children: [
           ['/guide/demo', '效果演示'],
-          //	['/guide/addQQGroup', '加 QQ 群交流反馈'],
           // ['/guide/customIcon', '扩展自定义图标库'],
           // ['/guide/theme', '自定义主题'],
           // ['/guide/i18n', '多语言切换'],
@@ -363,6 +354,7 @@ module.exports = {
       '/components/text',
       '/components/layout',
       '/components/cell',
+      'components/filterDropdown',
       '/components/tabbar',
       '/components/badge',
       '/components/divider',
